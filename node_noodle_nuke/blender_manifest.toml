@@ -1,0 +1,15 @@
+schema_version = "1.0.0"
+
+id = "node_noodle_nuke"
+version = "0.9.0"
+name = "Node Noodle Nuker"
+tagline = "Clean and organize messy Blender node trees"
+maintainer = "BLUE NILE 3D"
+type = "add-on"
+
+blender_version_min = "5.2.0"
+license = ["SPDX:GPL-3.0-or-later"]
+tags = ["Node", "Geometry Nodes", "Compositing", "Material"]
+
+[build]
+paths_exclude_pattern = ["__pycache__/", "*.pyc", ".git/"]
